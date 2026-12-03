@@ -7,7 +7,7 @@ The turn is the swerve at the end - the drop was deliberate, a favour:
 suspense makes the good news sweeter. Revision pass: cut the wordy
 "I wanted the suspense to last a little longer" tail to a four-word
 closer, so the joke lands on the twist instead of explaining it, and
-the line shrinks from 98 to 80 bytes (the tie-break favours smaller).
+the line shrinks from 98 to 78 bytes (the tie-break favours smaller).
 """
 import os
 
